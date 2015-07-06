@@ -1,4 +1,4 @@
-1. Responsive
+![](file:///C:/Users/Kyle%20Wolff/Pictures/kitty.jpg)1. Responsive
 1. HTML - Nutrition Fact Label (**KEEP**)
 1. When Facts are not populated with Data use static Label image 
 1. Create the Search List View - Back to the basic design 
@@ -11,4 +11,3 @@
 
 If time allows create the MCC Snake Game - Eats food Objects ie. Burgers, Fried, Pickles, Potatoes... 
 
-``COLORS: #feda35 - Yellow, #005dab - Blue``
